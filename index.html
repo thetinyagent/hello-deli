@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hello deli</title>
+<style>
+  :root { --cream:#fdf6e3; --ink:#2b2118; --crust:#c9772e; --pickle:#4f7d52; }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; min-height:100dvh; display:grid; place-items:center;
+    background:var(--cream); color:var(--ink);
+    font-family: ui-rounded, "Nunito", "Segoe UI", system-ui, sans-serif;
+    padding:24px;
+  }
+  main {
+    text-align:center; max-width:34rem; padding:2.5rem 2rem;
+    background:#fff; border:3px solid var(--ink); border-radius:24px;
+    box-shadow:8px 8px 0 var(--ink);
+  }
+  h1 { margin:0; font-size:clamp(2.6rem,10vw,4.5rem); line-height:1; letter-spacing:-.02em; }
+  h1 span { color:var(--crust); }
+  p { margin:1rem 0 0; font-size:1.15rem; line-height:1.5; }
+  .tag { display:inline-block; margin-top:1.4rem; padding:.45rem .9rem; border-radius:999px;
+         background:var(--pickle); color:#fff; font-size:.95rem; }
+</style>
+</head>
+<body>
+  <main>
+    <h1>hello <span>deli</span></h1>
+    <p>A tiny corner shop on the web: fresh words, served warm, open all hours.</p>
+    <p class="tag">made by the theTinyLab collective</p>
+  </main>
+</body>
+</html>
